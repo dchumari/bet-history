@@ -7938,7 +7938,7 @@
   {
     "match": "Nottm Forest – Chelsea",
     "prediction": "BTTS",
-    "odds": 1.61,
+    "odds": "1.61",
     "status": "Won",
     "date": "2026-11-27",
     "hash": "acd741901cd3d3029166ff91c9992bcd"
@@ -7946,7 +7946,7 @@
   {
     "match": "Venezia – Bologna",
     "prediction": "2",
-    "odds": 2.2,
+    "odds": "2.2",
     "status": "Lost",
     "date": "2026-11-27",
     "hash": "317cff9299fafc978d2bb0d0ec8e16ed"
@@ -7954,7 +7954,7 @@
   {
     "match": "Levante – Racing",
     "prediction": "1",
-    "odds": 2.0,
+    "odds": "2.0",
     "status": "Lost",
     "date": "2026-11-27",
     "hash": "93fe007f025a7f3a0eb1b50a296b25a9"
@@ -7962,7 +7962,7 @@
   {
     "match": "Bremen – Mgladbach",
     "prediction": "1",
-    "odds": 1.7,
+    "odds": "1.7",
     "status": "Lost",
     "date": "2026-11-27",
     "hash": "e26cfbf1818d2b10cb3a19cad84a9e43"
@@ -7970,7 +7970,7 @@
   {
     "match": "Saints – Middlesbrough",
     "prediction": "BTTS",
-    "odds": 1.5,
+    "odds": "1.5",
     "status": "Lost",
     "date": "2026-11-27",
     "hash": "2752ea28355b6692084869a32e39eab8"
