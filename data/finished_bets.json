@@ -7974,5 +7974,61 @@
     "status": "Lost",
     "date": "2026-11-27",
     "hash": "2752ea28355b6692084869a32e39eab8"
+  },
+  {
+    "match": "Como – Juventus",
+    "prediction": "1",
+    "odds": 2.0,
+    "status": "Won",
+    "date": "2026-11-29",
+    "hash": "97dbfb522506bd2a07fabaa36f701fc1"
+  },
+  {
+    "match": "Sunderland – Tottenham",
+    "prediction": "2",
+    "odds": 1.9,
+    "status": "Won",
+    "date": "2026-11-29",
+    "hash": "4381de16b5fa68453fba56b7b3173555"
+  },
+  {
+    "match": "Deportivo – Barcelona",
+    "prediction": "2",
+    "odds": 1.16,
+    "status": "Won",
+    "date": "2026-11-29",
+    "hash": "ffc002aaa5a813df4fa5b722114730db"
+  },
+  {
+    "match": "Arsenal – Man City",
+    "prediction": "1",
+    "odds": 1.95,
+    "status": "Lost",
+    "date": "2026-11-29",
+    "hash": "ede35021b1d48f2d88e8f2fffa3269ab"
+  },
+  {
+    "match": "Everton – Liverpool",
+    "prediction": "2",
+    "odds": 1.75,
+    "status": "Lost",
+    "date": "2026-11-29",
+    "hash": "64b6e53192857a5e865d05a4a7f8ef02"
+  },
+  {
+    "match": "Leeds – Coventry",
+    "prediction": "1",
+    "odds": 1.48,
+    "status": "Won",
+    "date": "2026-11-29",
+    "hash": "7d62926825206c336cd1e6d878179deb"
+  },
+  {
+    "match": "Elche – Atletico Madrid",
+    "prediction": "2",
+    "odds": 1.45,
+    "status": "Won",
+    "date": "2026-11-29",
+    "hash": "0a9923868296eb33754c835f4ac54006"
   }
 ]
