@@ -8138,7 +8138,7 @@
   {
     "match": "Juventus – Sassuolo",
     "prediction": "1",
-    "odds": 1.27,
+    "odds": "1.27",
     "status": "Won",
     "date": "2026-12-03",
     "hash": "b74b9da0f900b291d0facdda3670d315"
@@ -8146,7 +8146,7 @@
   {
     "match": "Atletico Paso – Sevilla",
     "prediction": "2",
-    "odds": 1.24,
+    "odds": "1.24",
     "status": "Won",
     "date": "2026-12-03",
     "hash": "609622a14c631f822552bc2ca10edefc"
@@ -8154,7 +8154,7 @@
   {
     "match": "Real Avila – Getafe",
     "prediction": "BTTS",
-    "odds": 1.95,
+    "odds": "1.95",
     "status": "Lost",
     "date": "2026-12-03",
     "hash": "59c28d171ef5b9784e9eaa329473e14b"
@@ -8162,7 +8162,7 @@
   {
     "match": "Tottenham – Fulham",
     "prediction": "1",
-    "odds": 1.72,
+    "odds": "1.72",
     "status": "Lost",
     "date": "2026-12-03",
     "hash": "51a5981202965867b3171a0352da6b55"
@@ -8170,9 +8170,49 @@
   {
     "match": "Eyupspor – Mus Spor",
     "prediction": "1",
-    "odds": 1.57,
+    "odds": "1.57",
     "status": "Lost",
     "date": "2026-12-03",
     "hash": "bb753ccda17db77e64f8e1d37aff9f33"
+  },
+  {
+    "match": "Toulouse – PSG",
+    "prediction": "2",
+    "odds": 1.45,
+    "status": "Won",
+    "date": "2026-12-04",
+    "hash": "65b0f9ae06e97e00c837886bd7b85fb7"
+  },
+  {
+    "match": "Wimborne – Bradford",
+    "prediction": "2",
+    "odds": 1.24,
+    "status": "Won",
+    "date": "2026-12-04",
+    "hash": "8a0112b8707da110ff5f6780e9d40a5b"
+  },
+  {
+    "match": "Bayern – Paderborn",
+    "prediction": "1",
+    "odds": 1.14,
+    "status": "Won",
+    "date": "2026-12-04",
+    "hash": "47ddb8bd23e34ba3a7c1646b3b8677a1"
+  },
+  {
+    "match": "Alaves – Espanyol",
+    "prediction": "1",
+    "odds": 1.9,
+    "status": "Lost",
+    "date": "2026-12-04",
+    "hash": "79c8dea02dd04df3560d09eceba21f55"
+  },
+  {
+    "match": "Bologna – Roma",
+    "prediction": "2",
+    "odds": 1.66,
+    "status": "Lost",
+    "date": "2026-12-04",
+    "hash": "719ffe40c406f6079334ddaed451a6ed"
   }
 ]
