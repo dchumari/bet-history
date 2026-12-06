@@ -8178,7 +8178,7 @@
   {
     "match": "Toulouse – PSG",
     "prediction": "2",
-    "odds": 1.45,
+    "odds": "1.45",
     "status": "Won",
     "date": "2026-12-04",
     "hash": "65b0f9ae06e97e00c837886bd7b85fb7"
@@ -8186,7 +8186,7 @@
   {
     "match": "Wimborne – Bradford",
     "prediction": "2",
-    "odds": 1.24,
+    "odds": "1.24",
     "status": "Won",
     "date": "2026-12-04",
     "hash": "8a0112b8707da110ff5f6780e9d40a5b"
@@ -8194,7 +8194,7 @@
   {
     "match": "Bayern – Paderborn",
     "prediction": "1",
-    "odds": 1.14,
+    "odds": "1.14",
     "status": "Won",
     "date": "2026-12-04",
     "hash": "47ddb8bd23e34ba3a7c1646b3b8677a1"
@@ -8202,7 +8202,7 @@
   {
     "match": "Alaves – Espanyol",
     "prediction": "1",
-    "odds": 1.9,
+    "odds": "1.9",
     "status": "Lost",
     "date": "2026-12-04",
     "hash": "79c8dea02dd04df3560d09eceba21f55"
@@ -8210,9 +8210,49 @@
   {
     "match": "Bologna – Roma",
     "prediction": "2",
-    "odds": 1.66,
+    "odds": "1.66",
     "status": "Lost",
     "date": "2026-12-04",
     "hash": "719ffe40c406f6079334ddaed451a6ed"
+  },
+  {
+    "match": "Man Utd – Coventry",
+    "prediction": "1",
+    "odds": 1.57,
+    "status": "Won",
+    "date": "2026-12-05",
+    "hash": "c7212ac46839a5dd472fdac381a30d8a"
+  },
+  {
+    "match": "Barcelona – Celta",
+    "prediction": "1",
+    "odds": 1.12,
+    "status": "Won",
+    "date": "2026-12-05",
+    "hash": "7080386a242d85470a6cfee72fa9b0ea"
+  },
+  {
+    "match": "Freiburg – Hoffenheim",
+    "prediction": "1",
+    "odds": 1.85,
+    "status": "Lost",
+    "date": "2026-12-05",
+    "hash": "eb21be3e9e4edf92710ba2b6560df0b7"
+  },
+  {
+    "match": "Leipzig – Mainz",
+    "prediction": "1",
+    "odds": 1.55,
+    "status": "Lost",
+    "date": "2026-12-05",
+    "hash": "af4f8f427a8409647e7dbb40625076e7"
+  },
+  {
+    "match": "Napoli – Lecce",
+    "prediction": "1",
+    "odds": 1.33,
+    "status": "Lost",
+    "date": "2026-12-05",
+    "hash": "d289aec2b65f57b058ded5f1b62602bc"
   }
 ]
