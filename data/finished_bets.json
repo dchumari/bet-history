@@ -8218,7 +8218,7 @@
   {
     "match": "Man Utd – Coventry",
     "prediction": "1",
-    "odds": 1.57,
+    "odds": "1.57",
     "status": "Won",
     "date": "2026-12-05",
     "hash": "c7212ac46839a5dd472fdac381a30d8a"
@@ -8226,7 +8226,7 @@
   {
     "match": "Barcelona – Celta",
     "prediction": "1",
-    "odds": 1.12,
+    "odds": "1.12",
     "status": "Won",
     "date": "2026-12-05",
     "hash": "7080386a242d85470a6cfee72fa9b0ea"
@@ -8234,7 +8234,7 @@
   {
     "match": "Freiburg – Hoffenheim",
     "prediction": "1",
-    "odds": 1.85,
+    "odds": "1.85",
     "status": "Lost",
     "date": "2026-12-05",
     "hash": "eb21be3e9e4edf92710ba2b6560df0b7"
@@ -8242,7 +8242,7 @@
   {
     "match": "Leipzig – Mainz",
     "prediction": "1",
-    "odds": 1.55,
+    "odds": "1.55",
     "status": "Lost",
     "date": "2026-12-05",
     "hash": "af4f8f427a8409647e7dbb40625076e7"
@@ -8250,9 +8250,49 @@
   {
     "match": "Napoli – Lecce",
     "prediction": "1",
-    "odds": 1.33,
+    "odds": "1.33",
     "status": "Lost",
     "date": "2026-12-05",
     "hash": "d289aec2b65f57b058ded5f1b62602bc"
+  },
+  {
+    "match": "AC Milan – Parma",
+    "prediction": "1",
+    "odds": 1.22,
+    "status": "Won",
+    "date": "2026-12-06",
+    "hash": "77e781556518272f637fe2cfe8410cc9"
+  },
+  {
+    "match": "Tottenham – Arsenal",
+    "prediction": "2",
+    "odds": 1.95,
+    "status": "Lost",
+    "date": "2026-12-06",
+    "hash": "cbeb88a9e8dce1080af62c42572f8cbf"
+  },
+  {
+    "match": "Lazio – Atalanta",
+    "prediction": "1",
+    "odds": 1.95,
+    "status": "Lost",
+    "date": "2026-12-06",
+    "hash": "e575946326ed905b324849945bd4bba9"
+  },
+  {
+    "match": "Newcastle – Sunderland",
+    "prediction": "1",
+    "odds": 1.8,
+    "status": "Lost",
+    "date": "2026-12-06",
+    "hash": "0b45eb2b152ad49650a49ad1f51c0ce0"
+  },
+  {
+    "match": "Bilbao – Real Madrid",
+    "prediction": "2",
+    "odds": 1.55,
+    "status": "Lost",
+    "date": "2026-12-06",
+    "hash": "2d4d75bf8f752d9735e7f3401cbe083b"
   }
 ]
