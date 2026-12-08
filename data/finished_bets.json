@@ -8258,7 +8258,7 @@
   {
     "match": "AC Milan – Parma",
     "prediction": "1",
-    "odds": 1.22,
+    "odds": "1.22",
     "status": "Won",
     "date": "2026-12-06",
     "hash": "77e781556518272f637fe2cfe8410cc9"
@@ -8266,7 +8266,7 @@
   {
     "match": "Tottenham – Arsenal",
     "prediction": "2",
-    "odds": 1.95,
+    "odds": "1.95",
     "status": "Lost",
     "date": "2026-12-06",
     "hash": "cbeb88a9e8dce1080af62c42572f8cbf"
@@ -8274,7 +8274,7 @@
   {
     "match": "Lazio – Atalanta",
     "prediction": "1",
-    "odds": 1.95,
+    "odds": "1.95",
     "status": "Lost",
     "date": "2026-12-06",
     "hash": "e575946326ed905b324849945bd4bba9"
@@ -8282,7 +8282,7 @@
   {
     "match": "Newcastle – Sunderland",
     "prediction": "1",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Lost",
     "date": "2026-12-06",
     "hash": "0b45eb2b152ad49650a49ad1f51c0ce0"
@@ -8290,9 +8290,49 @@
   {
     "match": "Bilbao – Real Madrid",
     "prediction": "2",
-    "odds": 1.55,
+    "odds": "1.55",
     "status": "Lost",
     "date": "2026-12-06",
     "hash": "2d4d75bf8f752d9735e7f3401cbe083b"
+  },
+  {
+    "match": "Alverca – Moreirense",
+    "prediction": "1",
+    "odds": 1.81,
+    "status": "Won",
+    "date": "2026-12-07",
+    "hash": "426f7de8b13f6d5462f60f04ccb63ee7"
+  },
+  {
+    "match": "Fiorentina – Cagliari",
+    "prediction": "1",
+    "odds": 1.66,
+    "status": "Won",
+    "date": "2026-12-07",
+    "hash": "937a7f862a73355aed1bcec0fe610a2b"
+  },
+  {
+    "match": "Hibernian – Rangers",
+    "prediction": "2",
+    "odds": 1.51,
+    "status": "Won",
+    "date": "2026-12-07",
+    "hash": "9953d1cacd8f529e24d154f30753aff0"
+  },
+  {
+    "match": "Sevilla – Malaga",
+    "prediction": "1",
+    "odds": 1.42,
+    "status": "Won",
+    "date": "2026-12-07",
+    "hash": "80fad64c41a0ff3a1c0d4dbcf5d2cf49"
+  },
+  {
+    "match": "Venezia – Sassuolo",
+    "prediction": "1X",
+    "odds": 1.33,
+    "status": "Won",
+    "date": "2026-12-07",
+    "hash": "c4e0e3ec533f67908848f47acaf5707a"
   }
 ]
