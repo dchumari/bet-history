@@ -8298,7 +8298,7 @@
   {
     "match": "Alverca – Moreirense",
     "prediction": "1",
-    "odds": 1.81,
+    "odds": "1.81",
     "status": "Won",
     "date": "2026-12-07",
     "hash": "426f7de8b13f6d5462f60f04ccb63ee7"
@@ -8306,7 +8306,7 @@
   {
     "match": "Fiorentina – Cagliari",
     "prediction": "1",
-    "odds": 1.66,
+    "odds": "1.66",
     "status": "Won",
     "date": "2026-12-07",
     "hash": "937a7f862a73355aed1bcec0fe610a2b"
@@ -8314,7 +8314,7 @@
   {
     "match": "Hibernian – Rangers",
     "prediction": "2",
-    "odds": 1.51,
+    "odds": "1.51",
     "status": "Won",
     "date": "2026-12-07",
     "hash": "9953d1cacd8f529e24d154f30753aff0"
@@ -8322,7 +8322,7 @@
   {
     "match": "Sevilla – Malaga",
     "prediction": "1",
-    "odds": 1.42,
+    "odds": "1.42",
     "status": "Won",
     "date": "2026-12-07",
     "hash": "80fad64c41a0ff3a1c0d4dbcf5d2cf49"
@@ -8330,9 +8330,65 @@
   {
     "match": "Venezia – Sassuolo",
     "prediction": "1X",
-    "odds": 1.33,
+    "odds": "1.33",
     "status": "Won",
     "date": "2026-12-07",
     "hash": "c4e0e3ec533f67908848f47acaf5707a"
+  },
+  {
+    "match": "Slovan – Shakhtar",
+    "prediction": "2",
+    "odds": 1.61,
+    "status": "Won",
+    "date": "2026-12-08",
+    "hash": "d19b2b5471feabcfe354b2a05d9b0066"
+  },
+  {
+    "match": "Arsenal – Real Madrid",
+    "prediction": "BTTS",
+    "odds": 1.53,
+    "status": "Won",
+    "date": "2026-12-08",
+    "hash": "14a1427d9e7853e3549a037f9ef0511c"
+  },
+  {
+    "match": "Stuttgart – Lille",
+    "prediction": "1",
+    "odds": 1.85,
+    "status": "Lost",
+    "date": "2026-12-08",
+    "hash": "94874a85c15ed3a94175c96661a2c153"
+  },
+  {
+    "match": "Betis – Como",
+    "prediction": "BTTS",
+    "odds": 1.44,
+    "status": "Lost",
+    "date": "2026-12-08",
+    "hash": "7b25c481628af794cf6352cdc3058434"
+  },
+  {
+    "match": "Lens – Bodo Glimt",
+    "prediction": "BTTS",
+    "odds": 1.4,
+    "status": "Lost",
+    "date": "2026-12-08",
+    "hash": "21e31b91809cd8149191c513330b921d"
+  },
+  {
+    "match": "Barcelona – Man City",
+    "prediction": "1",
+    "odds": 1.9,
+    "status": "Won",
+    "date": "2026-12-08",
+    "hash": "cb380a5432afbee5741223a6431411a8"
+  },
+  {
+    "match": "Napoli – Club Brugge",
+    "prediction": "1",
+    "odds": 1.75,
+    "status": "Won",
+    "date": "2026-12-08",
+    "hash": "634f636d639af06abc6d1f72ae230808"
   }
 ]
