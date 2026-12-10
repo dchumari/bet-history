@@ -8338,7 +8338,7 @@
   {
     "match": "Slovan – Shakhtar",
     "prediction": "2",
-    "odds": 1.61,
+    "odds": "1.61",
     "status": "Won",
     "date": "2026-12-08",
     "hash": "d19b2b5471feabcfe354b2a05d9b0066"
@@ -8346,7 +8346,7 @@
   {
     "match": "Arsenal – Real Madrid",
     "prediction": "BTTS",
-    "odds": 1.53,
+    "odds": "1.53",
     "status": "Won",
     "date": "2026-12-08",
     "hash": "14a1427d9e7853e3549a037f9ef0511c"
@@ -8354,7 +8354,7 @@
   {
     "match": "Stuttgart – Lille",
     "prediction": "1",
-    "odds": 1.85,
+    "odds": "1.85",
     "status": "Lost",
     "date": "2026-12-08",
     "hash": "94874a85c15ed3a94175c96661a2c153"
@@ -8362,7 +8362,7 @@
   {
     "match": "Betis – Como",
     "prediction": "BTTS",
-    "odds": 1.44,
+    "odds": "1.44",
     "status": "Lost",
     "date": "2026-12-08",
     "hash": "7b25c481628af794cf6352cdc3058434"
@@ -8370,7 +8370,7 @@
   {
     "match": "Lens – Bodo Glimt",
     "prediction": "BTTS",
-    "odds": 1.4,
+    "odds": "1.4",
     "status": "Lost",
     "date": "2026-12-08",
     "hash": "21e31b91809cd8149191c513330b921d"
@@ -8378,7 +8378,7 @@
   {
     "match": "Barcelona – Man City",
     "prediction": "1",
-    "odds": 1.9,
+    "odds": "1.9",
     "status": "Won",
     "date": "2026-12-08",
     "hash": "cb380a5432afbee5741223a6431411a8"
@@ -8386,9 +8386,49 @@
   {
     "match": "Napoli – Club Brugge",
     "prediction": "1",
-    "odds": 1.75,
+    "odds": "1.75",
     "status": "Won",
     "date": "2026-12-08",
     "hash": "634f636d639af06abc6d1f72ae230808"
+  },
+  {
+    "match": "Omonia – Celtic",
+    "prediction": "BTTS",
+    "odds": 1.5,
+    "status": "Won",
+    "date": "2026-12-09",
+    "hash": "b5879b86939279e9643cd4dabd5726ce"
+  },
+  {
+    "match": "Sociedad – Torreense",
+    "prediction": "1",
+    "odds": 1.14,
+    "status": "Won",
+    "date": "2026-12-09",
+    "hash": "52c5e02504e5f892225f9f846969635a"
+  },
+  {
+    "match": "NK Celje – Olympiakos",
+    "prediction": "2",
+    "odds": 1.5,
+    "status": "Lost",
+    "date": "2026-12-09",
+    "hash": "8a7e596610fe5bbc280dd52491a2c751"
+  },
+  {
+    "match": "Brighton – Monaco",
+    "prediction": "1",
+    "odds": 1.48,
+    "status": "Lost",
+    "date": "2026-12-09",
+    "hash": "798cb399dda19e15b6213201efb7df52"
+  },
+  {
+    "match": "Bournemouth – Plzen",
+    "prediction": "1",
+    "odds": 1.27,
+    "status": "Lost",
+    "date": "2026-12-09",
+    "hash": "fcc6dc01e1e0305515ca78aba44e9964"
   }
 ]
