@@ -8430,5 +8430,53 @@
     "status": "Lost",
     "date": "2026-12-09",
     "hash": "fcc6dc01e1e0305515ca78aba44e9964"
+  },
+  {
+    "match": "Como – Bologna",
+    "prediction": "1",
+    "odds": 1.57,
+    "status": "Won",
+    "date": "2026-12-11",
+    "hash": "90e07b4be56c18cebfd7c35960c44001"
+  },
+  {
+    "match": "Malaga – Barcelona",
+    "prediction": "2",
+    "odds": 1.11,
+    "status": "Won",
+    "date": "2026-12-11",
+    "hash": "e771ce391986fe9c1fbfc32b5a5a7821"
+  },
+  {
+    "match": "Liverpool – Leeds",
+    "prediction": "1",
+    "odds": 1.95,
+    "status": "Lost",
+    "date": "2026-12-11",
+    "hash": "2653372f686efa2d96e392715ae72f23"
+  },
+  {
+    "match": "Man City – Chelsea",
+    "prediction": "1",
+    "odds": 1.61,
+    "status": "Lost",
+    "date": "2026-12-11",
+    "hash": "5be7f00aaf9b35d99d595c78fd91d349"
+  },
+  {
+    "match": "Betis – Santander",
+    "prediction": "1",
+    "odds": 1.45,
+    "status": "Lost",
+    "date": "2026-12-11",
+    "hash": "1993a596c84fa7593dfb795e729c0848"
+  },
+  {
+    "match": "Udinese – Frosinone",
+    "prediction": "BTTS",
+    "odds": 1.44,
+    "status": "Won",
+    "date": "2026-12-11",
+    "hash": "d22a7fde414395f39105765a10fc3361"
   }
 ]
