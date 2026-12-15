@@ -8482,7 +8482,7 @@
   {
     "match": "Arsenal – Bournemouth",
     "prediction": "1",
-    "odds": 1.6,
+    "odds": "1.6",
     "status": "Won",
     "date": "2026-12-12",
     "hash": "6e4bd76105b13a1d900f73697c943026"
@@ -8490,7 +8490,7 @@
   {
     "match": "Real Madrid – Osasuna",
     "prediction": "1",
-    "odds": 1.11,
+    "odds": "1.11",
     "status": "Won",
     "date": "2026-12-12",
     "hash": "2bf8828a5d94a1663a533bf89cae7ede"
@@ -8498,7 +8498,7 @@
   {
     "match": "Sunderland – Nottm Forest",
     "prediction": "2",
-    "odds": 2.15,
+    "odds": "2.15",
     "status": "Lost",
     "date": "2026-12-12",
     "hash": "827cceac12ad09750b4bf3c8dfc796e2"
@@ -8506,7 +8506,7 @@
   {
     "match": "Hoffenheim – Bayern",
     "prediction": "2",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Lost",
     "date": "2026-12-12",
     "hash": "96294f9bf83a4ed7d2ecc2f33e04bf23"
@@ -8514,9 +8514,49 @@
   {
     "match": "Atletico Madrid – Valencia",
     "prediction": "1",
-    "odds": 1.33,
+    "odds": "1.33",
     "status": "Lost",
     "date": "2026-12-12",
     "hash": "a10660532521659d9560144868af17e4"
+  },
+  {
+    "match": "Atalanta – Genoa",
+    "prediction": "1",
+    "odds": 1.8,
+    "status": "Won",
+    "date": "2026-12-14",
+    "hash": "8ebd3c5c6a1581f0029d40fbdaccfe14"
+  },
+  {
+    "match": "Espanyol – Celta",
+    "prediction": "BTTS",
+    "odds": 1.8,
+    "status": "Won",
+    "date": "2026-12-14",
+    "hash": "6088ca2e2a2e4d03350bf0510ff563dd"
+  },
+  {
+    "match": "Hull – Tottenham",
+    "prediction": "BTTS",
+    "odds": 1.8,
+    "status": "Lost",
+    "date": "2026-12-14",
+    "hash": "1583d28ea2e6e3f5051238c62e672e5d"
+  },
+  {
+    "match": "Juventus – Monza",
+    "prediction": "1",
+    "odds": 1.38,
+    "status": "Lost",
+    "date": "2026-12-14",
+    "hash": "3706623125ef578097ccf3f2464c0bc5"
+  },
+  {
+    "match": "Vanpor – Erokspor",
+    "prediction": "BTTS",
+    "odds": 1.72,
+    "status": "Lost",
+    "date": "2026-12-14",
+    "hash": "86184279ff3b50f369a98cadf4302932"
   }
 ]
