@@ -8522,7 +8522,7 @@
   {
     "match": "Atalanta – Genoa",
     "prediction": "1",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Won",
     "date": "2026-12-14",
     "hash": "8ebd3c5c6a1581f0029d40fbdaccfe14"
@@ -8530,7 +8530,7 @@
   {
     "match": "Espanyol – Celta",
     "prediction": "BTTS",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Won",
     "date": "2026-12-14",
     "hash": "6088ca2e2a2e4d03350bf0510ff563dd"
@@ -8538,7 +8538,7 @@
   {
     "match": "Hull – Tottenham",
     "prediction": "BTTS",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Lost",
     "date": "2026-12-14",
     "hash": "1583d28ea2e6e3f5051238c62e672e5d"
@@ -8546,7 +8546,7 @@
   {
     "match": "Juventus – Monza",
     "prediction": "1",
-    "odds": 1.38,
+    "odds": "1.38",
     "status": "Lost",
     "date": "2026-12-14",
     "hash": "3706623125ef578097ccf3f2464c0bc5"
@@ -8554,9 +8554,49 @@
   {
     "match": "Vanpor – Erokspor",
     "prediction": "BTTS",
-    "odds": 1.72,
+    "odds": "1.72",
     "status": "Lost",
     "date": "2026-12-14",
     "hash": "86184279ff3b50f369a98cadf4302932"
+  },
+  {
+    "match": "Cartagena – Sevilla",
+    "prediction": "BTTS",
+    "odds": 1.66,
+    "status": "Won",
+    "date": "2026-12-15",
+    "hash": "ecfe68b4d3d695d4315f2395a1cbf1da"
+  },
+  {
+    "match": "Man City – Bradford",
+    "prediction": "1",
+    "odds": 1.1,
+    "status": "Won",
+    "date": "2026-12-15",
+    "hash": "f2d9634ca647480d4a218cf08e39e814"
+  },
+  {
+    "match": "Barnsley – MK Dons",
+    "prediction": "2",
+    "odds": 2.15,
+    "status": "Lost",
+    "date": "2026-12-15",
+    "hash": "b87045e62529d4775a5ed0451eaa394e"
+  },
+  {
+    "match": "Europa – Malaga",
+    "prediction": "BTTS",
+    "odds": 1.61,
+    "status": "Lost",
+    "date": "2026-12-15",
+    "hash": "6788cf41351f1ec7e80834d5fe13a96f"
+  },
+  {
+    "match": "Bologna – Palermo",
+    "prediction": "1",
+    "odds": 1.57,
+    "status": "Lost",
+    "date": "2026-12-15",
+    "hash": "9fca43943c969851d738d1b4c2524f63"
   }
 ]
