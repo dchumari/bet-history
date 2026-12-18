@@ -8598,5 +8598,77 @@
     "status": "Lost",
     "date": "2026-12-15",
     "hash": "9fca43943c969851d738d1b4c2524f63"
+  },
+  {
+    "match": "Fleetwood – Everton",
+    "prediction": "2",
+    "odds": 1.25,
+    "status": "Won",
+    "date": "2026-12-17",
+    "hash": "1c049989a983946a008854355a71bc26"
+  },
+  {
+    "match": "Monaco – Lincoln",
+    "prediction": "1",
+    "odds": 1.05,
+    "status": "Won",
+    "date": "2026-12-17",
+    "hash": "cfe9237ded7e9ba34bccbeb34691f4f1"
+  },
+  {
+    "match": "Panathinaikos – Brighton",
+    "prediction": "2",
+    "odds": 1.8,
+    "status": "Lost",
+    "date": "2026-12-17",
+    "hash": "a3963d255d08b7da8e78fd1b6d6625f6"
+  },
+  {
+    "match": "Midtjylland – Hajduk",
+    "prediction": "1",
+    "odds": 1.53,
+    "status": "Lost",
+    "date": "2026-12-17",
+    "hash": "dd1efc7de2884a23fd901eb842b62d36"
+  },
+  {
+    "match": "Ajax – Getafe",
+    "prediction": "1",
+    "odds": 1.44,
+    "status": "Lost",
+    "date": "2026-12-17",
+    "hash": "c279551b381a3c4a6525fc2ab7b3cfc4"
+  },
+  {
+    "match": "Majadahonda- Osasuna",
+    "prediction": "BTTS",
+    "odds": 1.7,
+    "status": "Won",
+    "date": "2026-12-17",
+    "hash": "2552e63e5c80fbdb560023e473f72a3e"
+  },
+  {
+    "match": "Mirandes – Deportivo",
+    "prediction": "BTTS",
+    "odds": 1.61,
+    "status": "Won",
+    "date": "2026-12-17",
+    "hash": "486d4d164f2d84bc8fa90ed60534432b"
+  },
+  {
+    "match": "Liverpool – Bournemouth",
+    "prediction": "1X",
+    "odds": 1.57,
+    "status": "Won",
+    "date": "2026-12-17",
+    "hash": "d1b91c537fe9a39fd43183c1ae68675b"
+  },
+  {
+    "match": "PSG – Mamelodi",
+    "prediction": "1",
+    "odds": 1.1,
+    "status": "Won",
+    "date": "2026-12-17",
+    "hash": "014f92e3bc63d8abb7d00e625938d31e"
   }
 ]
