@@ -8674,7 +8674,7 @@
   {
     "match": "Frosinone – Lazio",
     "prediction": "2",
-    "odds": 2.05,
+    "odds": "2.05",
     "status": "Won",
     "date": "2026-12-18",
     "hash": "3b2c7afc027f9b1da9908a2511f90fbe"
@@ -8682,7 +8682,7 @@
   {
     "match": "Farul – Arges",
     "prediction": "BTTS",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Won",
     "date": "2026-12-18",
     "hash": "d917c813c0dfc4073c477d518bb9b489"
@@ -8690,7 +8690,7 @@
   {
     "match": "Bayern – Bremen",
     "prediction": "1",
-    "odds": 1.33,
+    "odds": "1.33",
     "status": "Won",
     "date": "2026-12-18",
     "hash": "924fb1d9b327c7c864707c56e92e9c74"
@@ -8698,7 +8698,7 @@
   {
     "match": "Lecce – Inter",
     "prediction": "2",
-    "odds": 1.28,
+    "odds": "1.28",
     "status": "Won",
     "date": "2026-12-18",
     "hash": "3fda935b31508b92b0ad982e52c44d6f"
@@ -8706,7 +8706,7 @@
   {
     "match": "West Brom – Sheff Utd",
     "prediction": "1X",
-    "odds": 1.22,
+    "odds": "1.22",
     "status": "Won",
     "date": "2026-12-18",
     "hash": "5cce9602e7f68bcb42ab279eb0931cb6"
