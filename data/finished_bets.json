@@ -8794,7 +8794,7 @@
   {
     "match": "Al Raed – Al Jndal",
     "prediction": "1",
-    "odds": 1.83,
+    "odds": "1.83",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "c19b828054959caaa5dc17527576fa72"
@@ -8802,7 +8802,7 @@
   {
     "match": "Barnet – Leicester",
     "prediction": "2",
-    "odds": 1.61,
+    "odds": "1.61",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "148fb7517c8b2877a95f46ef69679a2d"
@@ -8810,7 +8810,7 @@
   {
     "match": "Braga – Academico",
     "prediction": "1",
-    "odds": 1.39,
+    "odds": "1.39",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "68c6c0c77b9d7f687087a784123c14bc"
@@ -8818,7 +8818,7 @@
   {
     "match": "Sporting – Estoril",
     "prediction": "1",
-    "odds": 1.15,
+    "odds": "1.15",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "495517ecb7886512933d0fb37aea4a83"
@@ -8826,7 +8826,7 @@
   {
     "match": "Inter – Lazio",
     "prediction": "1",
-    "odds": 1.7,
+    "odds": "1.7",
     "status": "Lost",
     "date": "2026-12-22",
     "hash": "467268a7a1b3386e76d7f9794b98496b"
@@ -8834,7 +8834,7 @@
   {
     "match": "Athletic Bilbao – Betis",
     "prediction": "1",
-    "odds": 1.9,
+    "odds": "1.9",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "397b57714bfc68fb3eae536c0e68acce"
@@ -8842,7 +8842,7 @@
   {
     "match": "Wolfsburg W – Union W",
     "prediction": "BTTS",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "bb09b5c28f65d38b1323c6187f13a9fb"
@@ -8850,9 +8850,49 @@
   {
     "match": "Famalicao – Porto",
     "prediction": "2",
-    "odds": 1.37,
+    "odds": "1.37",
     "status": "Won",
     "date": "2026-12-22",
     "hash": "09227c48f55091ba9097eb692ef50060"
+  },
+  {
+    "match": "Bandirma – Genclerbirligi",
+    "prediction": "2",
+    "odds": 1.27,
+    "status": "Won",
+    "date": "2026-12-23",
+    "hash": "134d3d4b0b14b3940c0720454e5f8d27"
+  },
+  {
+    "match": "PAOK – Larissa",
+    "prediction": "1",
+    "odds": 1.11,
+    "status": "Won",
+    "date": "2026-12-23",
+    "hash": "df3d80982b849f2f89423e156eeeb549"
+  },
+  {
+    "match": "Sivasspor – Samsunspor",
+    "prediction": "2",
+    "odds": 1.05,
+    "status": "Won",
+    "date": "2026-12-23",
+    "hash": "2832d36adcfb14d425b9855633529b79"
+  },
+  {
+    "match": "Al Ittihad – Bani Yas",
+    "prediction": "1",
+    "odds": 1.9,
+    "status": "Lost",
+    "date": "2026-12-23",
+    "hash": "f60b45f741442752a458a63465e47085"
+  },
+  {
+    "match": "Olympiakos – AEK",
+    "prediction": "1",
+    "odds": 1.81,
+    "status": "Lost",
+    "date": "2026-12-23",
+    "hash": "ac972e8afdb2a235a4ce8f8f4f8f4d09"
   }
 ]
