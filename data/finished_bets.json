@@ -8858,7 +8858,7 @@
   {
     "match": "Bandirma – Genclerbirligi",
     "prediction": "2",
-    "odds": 1.27,
+    "odds": "1.27",
     "status": "Won",
     "date": "2026-12-23",
     "hash": "134d3d4b0b14b3940c0720454e5f8d27"
@@ -8866,7 +8866,7 @@
   {
     "match": "PAOK – Larissa",
     "prediction": "1",
-    "odds": 1.11,
+    "odds": "1.11",
     "status": "Won",
     "date": "2026-12-23",
     "hash": "df3d80982b849f2f89423e156eeeb549"
@@ -8874,7 +8874,7 @@
   {
     "match": "Sivasspor – Samsunspor",
     "prediction": "2",
-    "odds": 1.05,
+    "odds": "1.05",
     "status": "Won",
     "date": "2026-12-23",
     "hash": "2832d36adcfb14d425b9855633529b79"
@@ -8882,7 +8882,7 @@
   {
     "match": "Al Ittihad – Bani Yas",
     "prediction": "1",
-    "odds": 1.9,
+    "odds": "1.9",
     "status": "Lost",
     "date": "2026-12-23",
     "hash": "f60b45f741442752a458a63465e47085"
@@ -8890,7 +8890,7 @@
   {
     "match": "Olympiakos – AEK",
     "prediction": "1",
-    "odds": 1.81,
+    "odds": "1.81",
     "status": "Lost",
     "date": "2026-12-23",
     "hash": "ac972e8afdb2a235a4ce8f8f4f8f4d09"
