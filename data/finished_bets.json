@@ -8958,5 +8958,77 @@
     "status": "Won",
     "date": "2026-12-25",
     "hash": "7be05ccc907eac15173267b5a43508af"
+  },
+  {
+    "match": "Man Utd – Nottm Forest",
+    "prediction": "1",
+    "odds": 2.1,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "4aff5db6ecbaa85ea1253108b7087dfe"
+  },
+  {
+    "match": "Santa Clara – Estrela",
+    "prediction": "1",
+    "odds": 1.81,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "f2d15d58e4df5ac2482e7998ed86abad"
+  },
+  {
+    "match": "Coventry – Chelsea",
+    "prediction": "2",
+    "odds": 1.66,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "230d88b4359f14bdf8d9247719d098d4"
+  },
+  {
+    "match": "Sudtirol – Carrarese",
+    "prediction": "X2",
+    "odds": 1.4,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "c75dda19d2fd5b20cfd36db82a16fa19"
+  },
+  {
+    "match": "Crystal Palace – Arsenal",
+    "prediction": "2",
+    "odds": 1.38,
+    "status": "Lost",
+    "date": "2026-12-27",
+    "hash": "9a13feb8e6e666c4a327b4496349a2e0"
+  },
+  {
+    "match": "Tottenham – Bournemouth",
+    "prediction": "1",
+    "odds": 2.2,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "e6f3fa1fb263fda3cab25926ec53f1be"
+  },
+  {
+    "match": "Aston Villa – Leeds",
+    "prediction": "1",
+    "odds": 2.15,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "41939da3120048088359350140cb8f3b"
+  },
+  {
+    "match": "Newcastle – Man City",
+    "prediction": "2",
+    "odds": 1.9,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "ea09f0c007a81e16eba40ce05ddb013d"
+  },
+  {
+    "match": "Fulham – Brighton",
+    "prediction": "2",
+    "odds": 1.85,
+    "status": "Won",
+    "date": "2026-12-27",
+    "hash": "e1a41b1a7fa7e9e59f06e96b1f1a2f1f"
   }
 ]
