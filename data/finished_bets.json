@@ -9074,7 +9074,7 @@
   {
     "match": "Hull – Leeds",
     "prediction": "2",
-    "odds": 1.85,
+    "odds": "1.85",
     "status": "Won",
     "date": "2026-12-29",
     "hash": "e0df7b865f7ada036e819c31636f73bc"
@@ -9082,7 +9082,7 @@
   {
     "match": "Port Vale – Bristol",
     "prediction": "1",
-    "odds": 1.71,
+    "odds": "1.71",
     "status": "Won",
     "date": "2026-12-29",
     "hash": "d503a27328617459de469499e6ec925e"
@@ -9090,7 +9090,7 @@
   {
     "match": "Newport – Shrewsbury",
     "prediction": "1",
-    "odds": 1.86,
+    "odds": "1.86",
     "status": "Lost",
     "date": "2026-12-29",
     "hash": "ea686463623dc6eebe859814c5b4ddcd"
@@ -9098,7 +9098,7 @@
   {
     "match": "Wrexham – Blackburn",
     "prediction": "1",
-    "odds": 1.71,
+    "odds": "1.71",
     "status": "Lost",
     "date": "2026-12-29",
     "hash": "57284c326c2275db546fcb264ca62d43"
@@ -9106,9 +9106,49 @@
   {
     "match": "Everton – Man City",
     "prediction": "2",
-    "odds": 1.57,
+    "odds": "1.57",
     "status": "Lost",
     "date": "2026-12-29",
     "hash": "8c10666cfc91ebf5deccdbb1516f410e"
+  },
+  {
+    "match": "Palace – Bournemouth",
+    "prediction": "2",
+    "odds": 1.95,
+    "status": "Won",
+    "date": "2026-12-30",
+    "hash": "8ba965b72c094c65d33bb38b2d88ac6b"
+  },
+  {
+    "match": "Ipswich – Chelsea",
+    "prediction": "2",
+    "odds": 1.65,
+    "status": "Won",
+    "date": "2026-12-30",
+    "hash": "f3716c0c7380ba5d09c0f4a7102952ed"
+  },
+  {
+    "match": "Man Utd – Sunderland",
+    "prediction": "1",
+    "odds": 1.57,
+    "status": "Won",
+    "date": "2026-12-30",
+    "hash": "94030ead3b2ebf5bfe32e483c70237c4"
+  },
+  {
+    "match": "Fulham – Arsenal",
+    "prediction": "2",
+    "odds": 1.48,
+    "status": "Won",
+    "date": "2026-12-30",
+    "hash": "69db2dd2dfc8fbed870266ee14486dc1"
+  },
+  {
+    "match": "Newcastle – Nottm Forest",
+    "prediction": "1",
+    "odds": 2.05,
+    "status": "Lost",
+    "date": "2026-12-30",
+    "hash": "045a4cc00338e415626cd6e0e4ddf73a"
   }
 ]
