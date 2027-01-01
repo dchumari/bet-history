@@ -9114,7 +9114,7 @@
   {
     "match": "Palace – Bournemouth",
     "prediction": "2",
-    "odds": 1.95,
+    "odds": "1.95",
     "status": "Won",
     "date": "2026-12-30",
     "hash": "8ba965b72c094c65d33bb38b2d88ac6b"
@@ -9122,7 +9122,7 @@
   {
     "match": "Ipswich – Chelsea",
     "prediction": "2",
-    "odds": 1.65,
+    "odds": "1.65",
     "status": "Won",
     "date": "2026-12-30",
     "hash": "f3716c0c7380ba5d09c0f4a7102952ed"
@@ -9130,7 +9130,7 @@
   {
     "match": "Man Utd – Sunderland",
     "prediction": "1",
-    "odds": 1.57,
+    "odds": "1.57",
     "status": "Won",
     "date": "2026-12-30",
     "hash": "94030ead3b2ebf5bfe32e483c70237c4"
@@ -9138,7 +9138,7 @@
   {
     "match": "Fulham – Arsenal",
     "prediction": "2",
-    "odds": 1.48,
+    "odds": "1.48",
     "status": "Won",
     "date": "2026-12-30",
     "hash": "69db2dd2dfc8fbed870266ee14486dc1"
@@ -9146,9 +9146,49 @@
   {
     "match": "Newcastle – Nottm Forest",
     "prediction": "1",
-    "odds": 2.05,
+    "odds": "2.05",
     "status": "Lost",
     "date": "2026-12-30",
     "hash": "045a4cc00338e415626cd6e0e4ddf73a"
+  },
+  {
+    "match": "Al Ettifaq – Al Feiha",
+    "prediction": "1",
+    "odds": 1.85,
+    "status": "Won",
+    "date": "2026-12-31",
+    "hash": "4beff083274a793f4cfcb5ebfad2a46f"
+  },
+  {
+    "match": "Cardiff – Barry Town",
+    "prediction": "1",
+    "odds": 1.8,
+    "status": "Won",
+    "date": "2026-12-31",
+    "hash": "2c19470b48684226a5294f58fd5e4a92"
+  },
+  {
+    "match": "CC Mariners – Melbourne",
+    "prediction": "2",
+    "odds": 1.57,
+    "status": "Won",
+    "date": "2026-12-31",
+    "hash": "97fbbc8f7d04f243f78ea85fa19bc527"
+  },
+  {
+    "match": "The New Saints – Holywell",
+    "prediction": "1",
+    "odds": 1.02,
+    "status": "Won",
+    "date": "2026-12-31",
+    "hash": "20da0c5cbc7185392d089516bc00d74b"
+  },
+  {
+    "match": "Al Ittihad – Al Taawoun",
+    "prediction": "1",
+    "odds": 1.5,
+    "status": "Lost",
+    "date": "2026-12-31",
+    "hash": "0c873455616e076d1c9f418817ec52f1"
   }
 ]
