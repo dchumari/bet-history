@@ -9154,7 +9154,7 @@
   {
     "match": "Al Ettifaq – Al Feiha",
     "prediction": "1",
-    "odds": 1.85,
+    "odds": "1.85",
     "status": "Won",
     "date": "2026-12-31",
     "hash": "4beff083274a793f4cfcb5ebfad2a46f"
@@ -9162,7 +9162,7 @@
   {
     "match": "Cardiff – Barry Town",
     "prediction": "1",
-    "odds": 1.8,
+    "odds": "1.8",
     "status": "Won",
     "date": "2026-12-31",
     "hash": "2c19470b48684226a5294f58fd5e4a92"
@@ -9170,7 +9170,7 @@
   {
     "match": "CC Mariners – Melbourne",
     "prediction": "2",
-    "odds": 1.57,
+    "odds": "1.57",
     "status": "Won",
     "date": "2026-12-31",
     "hash": "97fbbc8f7d04f243f78ea85fa19bc527"
@@ -9178,7 +9178,7 @@
   {
     "match": "The New Saints – Holywell",
     "prediction": "1",
-    "odds": 1.02,
+    "odds": "1.02",
     "status": "Won",
     "date": "2026-12-31",
     "hash": "20da0c5cbc7185392d089516bc00d74b"
@@ -9186,9 +9186,49 @@
   {
     "match": "Al Ittihad – Al Taawoun",
     "prediction": "1",
-    "odds": 1.5,
+    "odds": "1.5",
     "status": "Lost",
     "date": "2026-12-31",
     "hash": "0c873455616e076d1c9f418817ec52f1"
+  },
+  {
+    "match": "Southampton – Cardiff",
+    "prediction": "1",
+    "odds": 1.86,
+    "status": "Won",
+    "date": "2027-01-01",
+    "hash": "5c68704539aec49e0792bc8450e1c5a2"
+  },
+  {
+    "match": "Leeds – Everton",
+    "prediction": "1",
+    "odds": 1.8,
+    "status": "Won",
+    "date": "2027-01-01",
+    "hash": "28bdfa6568c8c6495d4e1d9eb1ba094c"
+  },
+  {
+    "match": "Middlesbrough – Preston",
+    "prediction": "1",
+    "odds": 1.27,
+    "status": "Won",
+    "date": "2027-01-01",
+    "hash": "01c4763e8544e3009e239cafc5a377ef"
+  },
+  {
+    "match": "West Brom – Stoke",
+    "prediction": "BTTS",
+    "odds": 1.83,
+    "status": "Lost",
+    "date": "2027-01-01",
+    "hash": "5c8a887df9a93e51a5155fe368926370"
+  },
+  {
+    "match": "Watford – QPR",
+    "prediction": "BTTS",
+    "odds": 1.66,
+    "status": "Lost",
+    "date": "2027-01-01",
+    "hash": "6f40735959f8eadf050adbdb0a155d89"
   }
 ]
